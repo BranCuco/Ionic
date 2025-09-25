@@ -1,0 +1,48 @@
+.hello-world-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 20px;
+
+  ion-card {
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+
+    h1 {
+      font-size: 2.5em;
+      color: var(--ion-color-primary);
+      margin: 20px 0;
+    }
+
+    p {
+      font-size: 1.1em;
+      color: var(--ion-color-medium);
+      margin: 15px 0;
+    }
+
+    .message {
+      font-size: 1.3em;
+      font-weight: bold;
+      color: var(--ion-color-success);
+      margin-top: 20px;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    ion-button {
+      margin: 20px 0;
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

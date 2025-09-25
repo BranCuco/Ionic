@@ -1,0 +1,32 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Hello World
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Hello World</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="hello-world-container">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Welcome to Ionic!</ion-card-title>
+        <ion-card-subtitle>Your first Ionic app</ion-card-subtitle>
+      </ion-card-header>
+      <ion-card-content>
+        <h1>Hello World! 🌍</h1>
+        <p>This is my first Ionic Angular application!</p>
+        <ion-button expand="block" color="primary" (click)="sayHello()">
+          Click me to say hello!
+        </ion-button>
+        <p *ngIf="message" class="message">{{ message }}</p>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>
